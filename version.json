@@ -4,12 +4,10 @@
  "apk": "https://github.com/thewayto2300-lgtm/am-chess/releases/latest/download/AMChess.apk",
  "notes": {
   "ar": [
-   "صفحات اللعب بقت مضغوطة وبتتشاف كلها من غير scroll: اختيار الوقت بقى صفوف صغيرة، وشرح القواعد بيظهر بس لما تشغّلها",
-   "الرئيسية بقت أصغر وأسرع في التصفح"
+   "أول نسخة من AM Chess: ألغاز، لعب ضد الكمبيوتر، تحليل بـ Stockfish، ماتشات أونلاين ودروسك من ملفات PGN"
   ],
   "en": [
-   "Play setup screens now fit without scrolling: compact time rows, and rule explanations show only when a rule is on",
-   "A tighter home page"
+   "The first AM Chess release: puzzles, play the computer, Stockfish analysis, online games and your own PGN lessons"
   ]
  }
 }
